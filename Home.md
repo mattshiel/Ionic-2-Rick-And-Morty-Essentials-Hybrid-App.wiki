@@ -1,5 +1,5 @@
 # _**Welcome to the Rick and Morty Essentials Wiki**_
-**By Matthew Shiel (G00338622)**
+**By Matthew Shiel**
 
 ![Picture of Rick and Morty](http://www.konbini.com/en/files/2017/03/social-1.jpg)
 
