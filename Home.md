@@ -35,4 +35,4 @@ _Rick and Morty Essentials_ has no set release date but expect a full commercial
 
 ## Why was it developed?
 
-_Rick and Morty Essentials_ was developed because **Rick and Morty** is in my opinion the best cartoon in the world right now and it always needs more fan appreciation, oh and also because I had to for college.
+_Rick and Morty Essentials_ was developed because **Rick and Morty** is my favourite cartoon and thought my first app should be something that I would actually download.
